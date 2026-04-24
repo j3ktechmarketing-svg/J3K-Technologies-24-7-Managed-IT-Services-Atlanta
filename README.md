@@ -12,7 +12,7 @@ Our team ensures your IT systems are continuously monitored, optimized, and secu
 
 Looking for 24/7 managed IT services in Atlanta? J3K Technologies delivers round-the-clock monitoring and proactive support to keep your systems running at peak performance.
 
-We don’t just fix problems—we prevent them before they impact your business.
+We don’t just fix problems we prevent them before they impact your business.
 
 ### 24/7 IT Services
 
